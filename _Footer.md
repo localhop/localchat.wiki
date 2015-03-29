@@ -1,1 +1,0 @@
-*See package.json for version details as they are subject to change
